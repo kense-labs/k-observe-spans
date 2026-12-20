@@ -1,6 +1,6 @@
 # k-observe-spans
 
-K0837 · 运行跨度树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0837 · 运行跨度树 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 分布式链路跨度树构造与校验器，验证单根性、父子时间包含（parent_start <= child_start <= child_end <= parent_end）与无环深度计算。
 
@@ -11,7 +11,7 @@ K0837 · 运行跨度树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import observe_spans;`：
 
 ```sh
-k add kense-labs/k-observe-spans --version "^0.1.0"
+k add kense-labs/k-observe-spans --version "^0.1.1"
 k lock
 k audit
 ```
