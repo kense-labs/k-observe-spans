@@ -1,4 +1,4 @@
-namespace core;
+namespace observe_spans_core;
 
 import std;
 

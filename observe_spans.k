@@ -1,7 +1,7 @@
 namespace observe_spans;
 
 import std;
-import .internal.core;
+import .internal.observe_spans_core;
 
 struct TreeResult {
     ok:        bool = false,
@@ -39,7 +39,7 @@ fn build_tree(n: i64, parents: const i64[:], ts_start: const i64[:], ts_end: con
     }
     var max_d: i64 = 0;
     for i in 0..n {
-        if core::has_cycle(parents, n, i) {
+        if observe_spans_core::has_cycle(parents, n, i) {
             return TreeResult { ok: false, rc: 3, .. };
         }
         let p = parents[i];
