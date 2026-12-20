@@ -1,0 +1,8 @@
+{
+  "scope": "分布式链路跨度树构造与校验器，验证单根性、父子时间包含（parent_start <= child_start <= child_end <= parent_end）与无环深度计算。",
+  "domain": "3 跨度拓扑（有效链/多根/悬空父/环路/子跨度时间越界）共 32 组树校验。",
+  "mutant": [
+    "            if ts_start[i] < ts_start[p] || ts_end[i] > ts_end[p] {",
+    "            if ts_start[i] < ts_start[p] {"
+  ]
+}
