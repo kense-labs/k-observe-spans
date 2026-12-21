@@ -50,9 +50,9 @@ fn build_tree(n: i64, parents: const i64[:], ts_start: const i64[:], ts_end: con
         }
         var d: i64 = 0;
         var cur = i;
-        while parents[cur] >= 0 {
+        while observe_spans_core::_k_at_i64(parents[..], cur) >= 0 {
             d += 1;
-            cur = parents[cur];
+            cur = observe_spans_core::_k_at_i64(parents[..], cur);
         }
         if d > max_d { max_d = d; }
     }
